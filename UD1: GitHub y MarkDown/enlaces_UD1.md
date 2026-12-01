@@ -83,7 +83,7 @@ En el desarrollo de proyectos de software, la documentación es una parte fundam
 
 En esta actividad vamos a investigar y comparar tres herramientas de generación de documentación: Javadoc, Doxygen y Sphinx, analizando sus principales características, facilidad de uso, integración con proyectos, formatos de salida, comunidad y curva de aprendizaje.
 
-Además, pondremos en práctica estas herramientas utilizando el proyecto desarrollado en el curso anterior, con el objetivo de comprobar cómo funcionan y conocer las posibilidades que ofrecen. Por último, realizaremos una reflexión sobre nuestra experiencia, valorando sus ventajas e inconvenientes y su utilidad a la hora de trabajar en proyectos individuales y colaborativos.
+Además, pondremos en práctica estas herramientas utilizando el proyecto desarrollado en el curso anterior, con el objetivo de comprobar cómo funcionan y conocer las posibilidades que ofrecen. Por último, realizaremos una reflexión sobre la experiencia, valorando sus ventajas e inconvenientes y su utilidad a la hora de trabajar en proyectos individuales y colaborativos.
 
 [Generadores de documentación.zip](https://github.com/user-attachments/files/35328517/Generadores.de.documentacion.zip)
 
