@@ -24,6 +24,6 @@ En la parte práctica se ha configurado Apache2 para permitir conexiones seguras
 
 Además, se ha establecido una redirección automática de HTTP a HTTPS y se han realizado diferentes comprobaciones mediante curl, OpenSSL y Firefox para verificar el funcionamiento de la conexión segura.
 
-Esta práctica ha permitido comprender cómo se implementa HTTPS en un servidor web y conocer la importancia de los certificados digitales para proteger la información transmitida entre clientes y servidores.
+Esta práctica me ha permitido comprender cómo se implementa HTTPS en un servidor web y conocer la importancia de los certificados digitales para proteger la información transmitida entre clientes y servidores.
 
 [Apache: HTTPS](https://github.com/ANNGGEE/pruebaGITHUB/blob/main/Apache%3A%20HTTPS.md)
