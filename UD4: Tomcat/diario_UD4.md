@@ -23,6 +23,8 @@ Lo que menos me ha gustado ha sido la parte más teórica, especialmente aprende
 
 ## 4. ¿Qué más me gustaría saber relacionado con la unidad?
 
-Me gustaría aprender a desplegar aplicaciones web más complejas en Tomcat, configurar usuarios y permisos y conocer cómo administrar el servidor de una forma más avanzada.
+Me gustaría aprender a desplegar aplicaciones web más complejas en Tomcat, configurar usuarios y permisos y conocer cómo administrar el servidor de una forma un poco más avanzada.
 
 También me gustaría profundizar en la configuración de los archivos de Tomcat, aprender a gestionar diferentes aplicaciones y conocer cómo se utiliza Apache Tomcat junto con otros servidores web en proyectos reales.
+
+Por último, me gustaría comprender mejor cómo funcionan los proxies inversos, cómo se establece la comunicación entre Apache y Tomcat y qué ventajas ofrece utilizar esta configuración en un entorno real.
